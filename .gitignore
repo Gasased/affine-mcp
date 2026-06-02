@@ -1,0 +1,7 @@
+node_modules/
+*.node
+.token
+*.log
+.env
+config.json
+.DS_Store

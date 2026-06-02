@@ -1,0 +1,54 @@
+{
+  "name": "affine-mcp",
+  "version": "0.1.0",
+  "description": "Read and write documents in a self-hosted AFFiNE instance from Claude (Claude Code / Claude Desktop) via a CLI and an MCP server.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Gasased",
+  "homepage": "https://github.com/Gasased/affine-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Gasased/affine-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Gasased/affine-mcp/issues"
+  },
+  "keywords": [
+    "affine",
+    "mcp",
+    "model-context-protocol",
+    "claude",
+    "blocksuite",
+    "yjs",
+    "cli"
+  ],
+  "bin": {
+    "affine-doc": "bin/affine-doc.js",
+    "affine-mcp-server": "bin/affine-mcp-server.js",
+    "affine-mcp-setup": "bin/affine-mcp-setup.js"
+  },
+  "exports": {
+    ".": "./src/affine-core.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "examples/",
+    "README.md",
+    "AGENTS.md",
+    "LICENSE",
+    ".env.example"
+  ],
+  "scripts": {
+    "setup": "node bin/affine-mcp-setup.js",
+    "mcp": "node bin/affine-mcp-server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "socket.io-client": "^4.7.5",
+    "zod": "^3.23.8"
+  }
+}

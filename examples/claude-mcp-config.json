@@ -1,0 +1,21 @@
+{
+  "//": "Claude Desktop / Claude Code MCP config for affine-mcp.",
+  "//remote": "REMOTE: the MCP server runs ON the AFFiNE server; Claude launches it over SSH stdio.",
+  "//local": "LOCAL: use the 'node' form below instead if Claude runs on the AFFiNE server itself.",
+  "mcpServers": {
+    "affine": {
+      "command": "ssh",
+      "args": [
+        "user@your-server",
+        "node",
+        "/path/to/affine-mcp/bin/affine-mcp-server.js"
+      ]
+    },
+    "affine-local-example": {
+      "command": "node",
+      "args": [
+        "/path/to/affine-mcp/bin/affine-mcp-server.js"
+      ]
+    }
+  }
+}
